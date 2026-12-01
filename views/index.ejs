@@ -2,7 +2,7 @@
 
 <style>
     body {
-        background-image: linear-gradient(rgba(248, 250, 252, 0.86), rgba(248, 250, 252, 0.90)), url("/images/WhatsApp Image 2026-12-01 at 02.22.15.jpeg");
+        background-image: linear-gradient(rgba(56, 56, 56, 0.86), rgba(73, 73, 73, 0.9)), url("/images/background.jpeg");
         background-size: cover;
         background-position: center;
         background-attachment: fixed;
@@ -13,7 +13,7 @@
 <div id="roleSelection" class="max-w-3xl mx-auto py-8">
     <div class="text-center mb-8 bg-white/90 backdrop-blur-sm px-6 py-5 rounded-3xl border border-purple-100 shadow-sm">
         <h1 class="text-2xl sm:text-3xl font-black text-purple-950">Giriş Bölməsini Seçin</h1>
-        <p class="text-sm text-slate-600 mt-2">Davam etmək üçün rolunuzu seçin və şifrəni daxil edin.</p>
+        <p class="text-sm text-slate-600 mt-2">Davam etmək üçün rolunuzu seçin.</p>
     </div>
 
     <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
@@ -23,7 +23,7 @@
             <p class="text-xs text-slate-600 mt-2">20% qayıb xəbərdarlıqları, üzrlü qeydlər, xaric olunmalar və fənn/ay jurnalları.</p>
         </button>
 
-        <button type="button" onclick="openPinModal('teacher')" class="text-left bg-white/95 backdrop-blur-sm p-6 rounded-3xl border-2 border-purple-100 hover:border-purple-600 shadow-sm transition cursor-pointer">
+        <button type="button" onclick="goToTeacher()" class="text-left bg-white/95 backdrop-blur-sm p-6 rounded-3xl border-2 border-purple-100 hover:border-purple-600 shadow-sm transition cursor-pointer">
             <span class="inline-block bg-purple-100 text-purple-800 text-xs font-bold px-3 py-1 rounded-full mb-3">Jurnal</span>
             <h2 class="text-xl font-black text-purple-950">Müəllim və ustalar üçün giriş</h2>
             <p class="text-xs text-slate-600 mt-2">Gündəlik və fənn davamiyyəti, yeni tarix əlavə etmə, qrup yaratma və düzəliş.</p>
@@ -45,12 +45,15 @@
 <script>
     let selectedRole = null;
 
+    function goToTeacher() {
+        sessionStorage.removeItem("ldptm_teacher_pin");
+        window.location.href = "/teacher";
+    }
+
     function openPinModal(role) {
         selectedRole = role;
         const titleEl = document.getElementById("pinModalTitle");
-        titleEl.innerText = role === "admin"
-            ? "İnzibati heyətin girişi - Şifrə"
-            : "Müəllim və ustalar üçün giriş - Şifrə";
+        titleEl.innerText = "İnzibati heyətin girişi - Şifrə";
         document.getElementById("pinInput").value = "";
         document.getElementById("pinModal").classList.remove("hidden");
         document.getElementById("pinInput").focus();
@@ -78,9 +81,6 @@
             } else {
                 alert(data.message || "Yanlış şifrə!");
             }
-        } else {
-            sessionStorage.setItem("ldptm_teacher_pin", pin);
-            window.location.href = "/teacher";
         }
     });
 </script>

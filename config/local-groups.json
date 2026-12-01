@@ -1,8 +1,8 @@
 [
   {
     "id": 1,
-    "pin": "s",
-    "name": "1",
+    "pin": "1",
+    "name": "Mühasibat uçotu (YTP) 4 illik - 1-ci kurs",
     "usta": "",
     "course": "1-ci kurs",
     "months": {
@@ -11,12 +11,174 @@
         "students": [
           {
             "id": 1,
-            "name": "S",
+            "name": "NİSƏXANIM BAYRAMOVA NATİQ QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
             "attendance": [
               "+"
-            ],
+            ]
+          },
+          {
+            "id": 2,
+            "name": "MƏHƏMMƏD MƏHƏRRƏMOV ZAHİD OĞLU",
             "excuseNote": "",
-            "expulsionNote": ""
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 3,
+            "name": "AİSƏ HÜSEYNZADƏ ELDƏNİZ QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 4,
+            "name": "ZEYNAB MƏMMƏDOVA RAHİM QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 5,
+            "name": "SƏBİNA HÜSEYNOVA XALIQ QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 6,
+            "name": "RAZİYYƏ ƏLİYEVA SEYMUR OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 7,
+            "name": "TÖHFA BABAYEVA ELDƏNİZ QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 8,
+            "name": "MİRSƏİD ASAYEV AMİD OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 9,
+            "name": "SABİR BAĞIRZADƏ QABİL OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 10,
+            "name": "AYSEL NOVRUZLU CAMİL QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 11,
+            "name": "FATİMƏ BABAZADƏ AMİN QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 12,
+            "name": "NİSA ƏLİZADƏ İBRAHİM QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 13,
+            "name": "AYNUR BABAYEVA İGİD QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 14,
+            "name": "GÜLMİRƏ ABDULLA NAMOĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 15,
+            "name": "İLAHƏ BAYRAMLI SEYMUR QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 16,
+            "name": "ADAN NURİYEVA FUAD QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 17,
+            "name": "ZAMİQ NƏSİRLİ ZABİT OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 18,
+            "name": "AYAN BAYRAMOVA ZƏFƏR QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 19,
+            "name": "FAZİL SÜLEYMANLI ƏLƏSGƏR OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
           }
         ]
       },
@@ -27,12 +189,174 @@
         "students": [
           {
             "id": 1,
-            "name": "S",
+            "name": "NİSƏXANIM BAYRAMOVA NATİQ QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
             "attendance": [
               "+"
-            ],
+            ]
+          },
+          {
+            "id": 2,
+            "name": "MƏHƏMMƏD MƏHƏRRƏMOV ZAHİD OĞLU",
             "excuseNote": "",
-            "expulsionNote": ""
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 3,
+            "name": "AİSƏ HÜSEYNZADƏ ELDƏNİZ QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 4,
+            "name": "ZEYNAB MƏMMƏDOVA RAHİM QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 5,
+            "name": "SƏBİNA HÜSEYNOVA XALIQ QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 6,
+            "name": "RAZİYYƏ ƏLİYEVA SEYMUR OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 7,
+            "name": "TÖHFA BABAYEVA ELDƏNİZ QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 8,
+            "name": "MİRSƏİD ASAYEV AMİD OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 9,
+            "name": "SABİR BAĞIRZADƏ QABİL OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 10,
+            "name": "AYSEL NOVRUZLU CAMİL QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 11,
+            "name": "FATİMƏ BABAZADƏ AMİN QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 12,
+            "name": "NİSA ƏLİZADƏ İBRAHİM QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 13,
+            "name": "AYNUR BABAYEVA İGİD QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 14,
+            "name": "GÜLMİRƏ ABDULLA NAMOĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 15,
+            "name": "İLAHƏ BAYRAMLI SEYMUR QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 16,
+            "name": "ADAN NURİYEVA FUAD QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 17,
+            "name": "ZAMİQ NƏSİRLİ ZABİT OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 18,
+            "name": "AYAN BAYRAMOVA ZƏFƏR QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 19,
+            "name": "FAZİL SÜLEYMANLI ƏLƏSGƏR OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
           }
         ]
       },
@@ -43,46 +367,1336 @@
         "students": [
           {
             "id": 1,
-            "name": "S",
+            "name": "NİSƏXANIM BAYRAMOVA NATİQ QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
             "attendance": [
               "+"
-            ],
+            ]
+          },
+          {
+            "id": 2,
+            "name": "MƏHƏMMƏD MƏHƏRRƏMOV ZAHİD OĞLU",
             "excuseNote": "",
-            "expulsionNote": ""
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 3,
+            "name": "AİSƏ HÜSEYNZADƏ ELDƏNİZ QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 4,
+            "name": "ZEYNAB MƏMMƏDOVA RAHİM QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 5,
+            "name": "SƏBİNA HÜSEYNOVA XALIQ QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 6,
+            "name": "RAZİYYƏ ƏLİYEVA SEYMUR OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 7,
+            "name": "TÖHFA BABAYEVA ELDƏNİZ QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 8,
+            "name": "MİRSƏİD ASAYEV AMİD OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 9,
+            "name": "SABİR BAĞIRZADƏ QABİL OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 10,
+            "name": "AYSEL NOVRUZLU CAMİL QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 11,
+            "name": "FATİMƏ BABAZADƏ AMİN QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 12,
+            "name": "NİSA ƏLİZADƏ İBRAHİM QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 13,
+            "name": "AYNUR BABAYEVA İGİD QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 14,
+            "name": "GÜLMİRƏ ABDULLA NAMOĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 15,
+            "name": "İLAHƏ BAYRAMLI SEYMUR QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 16,
+            "name": "ADAN NURİYEVA FUAD QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 17,
+            "name": "ZAMİQ NƏSİRLİ ZABİT OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 18,
+            "name": "AYAN BAYRAMOVA ZƏFƏR QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 19,
+            "name": "FAZİL SÜLEYMANLI ƏLƏSGƏR OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
           }
         ]
       },
       "Sentyabr": {
         "dates": [
-          "15.09"
+          "15.09",
+          "16.09",
+          "17.09",
+          "18.09"
         ],
         "students": [
           {
             "id": 1,
-            "name": "S",
+            "name": "NİSƏXANIM BAYRAMOVA NATİQ QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+q",
+              "q+",
+              "+",
+              "+"
+            ]
+          },
+          {
+            "id": 2,
+            "name": "MƏHƏMMƏD MƏHƏRRƏMOV ZAHİD OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+",
+              "+",
+              "+",
+              "-"
+            ]
+          },
+          {
+            "id": 3,
+            "name": "AİSƏ HÜSEYNZADƏ ELDƏNİZ QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "-",
+              "+",
+              "-",
+              "+"
+            ]
+          },
+          {
+            "id": 4,
+            "name": "ZEYNAB MƏMMƏDOVA RAHİM QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+",
+              "-",
+              "+",
+              "+"
+            ]
+          },
+          {
+            "id": 5,
+            "name": "SƏBİNA HÜSEYNOVA XALIQ QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+",
+              "+",
+              "+",
+              "+"
+            ]
+          },
+          {
+            "id": 6,
+            "name": "RAZİYYƏ ƏLİYEVA SEYMUR OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+",
+              "+",
+              "+",
+              "+"
+            ]
+          },
+          {
+            "id": 7,
+            "name": "TÖHFA BABAYEVA ELDƏNİZ QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+",
+              "+",
+              "+",
+              "-"
+            ]
+          },
+          {
+            "id": 8,
+            "name": "MİRSƏİD ASAYEV AMİD OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+",
+              "+",
+              "+",
+              "+"
+            ]
+          },
+          {
+            "id": 9,
+            "name": "SABİR BAĞIRZADƏ QABİL OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+",
+              "-",
+              "+",
+              "+"
+            ]
+          },
+          {
+            "id": 10,
+            "name": "AYSEL NOVRUZLU CAMİL QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+",
+              "+",
+              "+",
+              "+"
+            ]
+          },
+          {
+            "id": 11,
+            "name": "FATİMƏ BABAZADƏ AMİN QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+",
+              "-",
+              "-",
+              "+"
+            ]
+          },
+          {
+            "id": 12,
+            "name": "NİSA ƏLİZADƏ İBRAHİM QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+",
+              "+",
+              "-",
+              "+"
+            ]
+          },
+          {
+            "id": 13,
+            "name": "AYNUR BABAYEVA İGİD QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+",
+              "-",
+              "+",
+              "+"
+            ]
+          },
+          {
+            "id": 14,
+            "name": "GÜLMİRƏ ABDULLA NAMOĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+",
+              "+",
+              "+",
+              "+"
+            ]
+          },
+          {
+            "id": 15,
+            "name": "İLAHƏ BAYRAMLI SEYMUR QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+",
+              "+",
+              "+",
+              "+"
+            ]
+          },
+          {
+            "id": 16,
+            "name": "ADAN NURİYEVA FUAD QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+",
+              "+",
+              "+",
+              "+"
+            ]
+          },
+          {
+            "id": 17,
+            "name": "ZAMİQ NƏSİRLİ ZABİT OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "-",
+              "-",
+              "-",
+              "-"
+            ]
+          },
+          {
+            "id": 18,
+            "name": "AYAN BAYRAMOVA ZƏFƏR QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+",
+              "-",
+              "+",
+              "-"
+            ]
+          },
+          {
+            "id": 19,
+            "name": "FAZİL SÜLEYMANLI ƏLƏSGƏR OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+",
+              "+",
+              "+",
+              "+"
+            ]
+          }
+        ]
+      },
+      "Yanvar": {
+        "dates": [
+          "12.01"
+        ],
+        "students": [
+          {
+            "id": 1,
+            "name": "NİSƏXANIM BAYRAMOVA NATİQ QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 2,
+            "name": "MƏHƏMMƏD MƏHƏRRƏMOV ZAHİD OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 3,
+            "name": "AİSƏ HÜSEYNZADƏ ELDƏNİZ QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 4,
+            "name": "ZEYNAB MƏMMƏDOVA RAHİM QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 5,
+            "name": "SƏBİNA HÜSEYNOVA XALIQ QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 6,
+            "name": "RAZİYYƏ ƏLİYEVA SEYMUR OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 7,
+            "name": "TÖHFA BABAYEVA ELDƏNİZ QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 8,
+            "name": "MİRSƏİD ASAYEV AMİD OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 9,
+            "name": "SABİR BAĞIRZADƏ QABİL OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 10,
+            "name": "AYSEL NOVRUZLU CAMİL QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 11,
+            "name": "FATİMƏ BABAZADƏ AMİN QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 12,
+            "name": "NİSA ƏLİZADƏ İBRAHİM QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 13,
+            "name": "AYNUR BABAYEVA İGİD QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 14,
+            "name": "GÜLMİRƏ ABDULLA NAMOĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 15,
+            "name": "İLAHƏ BAYRAMLI SEYMUR QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 16,
+            "name": "ADAN NURİYEVA FUAD QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 17,
+            "name": "ZAMİQ NƏSİRLİ ZABİT OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 18,
+            "name": "AYAN BAYRAMOVA ZƏFƏR QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 19,
+            "name": "FAZİL SÜLEYMANLI ƏLƏSGƏR OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          }
+        ]
+      }
+    },
+    "eduType": "İlkin və Texniki Peşə",
+    "groupNum": "Qrup № 030202",
+    "subjects": [
+      {
+        "name": "Azərbaycan dili",
+        "dates": [
+          "15.09",
+          "16.09"
+        ],
+        "limit": 14,
+        "teacher": "A. Sevda",
+        "students": [
+          {
+            "id": 1,
+            "name": "NİSƏXANIM BAYRAMOVA NATİQ QIZI",
+            "attendance": [
+              "+q",
+              "+q"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 2,
+            "name": "MƏHƏMMƏD MƏHƏRRƏMOV ZAHİD OĞLU",
+            "attendance": [
+              "+",
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 3,
+            "name": "AİSƏ HÜSEYNZADƏ ELDƏNİZ QIZI",
+            "attendance": [
+              "+",
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 4,
+            "name": "ZEYNAB MƏMMƏDOVA RAHİM QIZI",
+            "attendance": [
+              "+",
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 5,
+            "name": "SƏBİNA HÜSEYNOVA XALIQ QIZI",
+            "attendance": [
+              "+",
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 6,
+            "name": "RAZİYYƏ ƏLİYEVA SEYMUR OĞLU",
+            "attendance": [
+              "+",
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 7,
+            "name": "TÖHFA BABAYEVA ELDƏNİZ QIZI",
+            "attendance": [
+              "+",
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 8,
+            "name": "MİRSƏİD ASAYEV AMİD OĞLU",
+            "attendance": [
+              "+",
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 9,
+            "name": "SABİR BAĞIRZADƏ QABİL OĞLU",
+            "attendance": [
+              "+",
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 10,
+            "name": "AYSEL NOVRUZLU CAMİL QIZI",
+            "attendance": [
+              "+",
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 11,
+            "name": "FATİMƏ BABAZADƏ AMİN QIZI",
+            "attendance": [
+              "+",
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 12,
+            "name": "NİSA ƏLİZADƏ İBRAHİM QIZI",
+            "attendance": [
+              "+",
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 13,
+            "name": "AYNUR BABAYEVA İGİD QIZI",
+            "attendance": [
+              "+",
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 14,
+            "name": "GÜLMİRƏ ABDULLA NAMOĞLU",
+            "attendance": [
+              "+",
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 15,
+            "name": "İLAHƏ BAYRAMLI SEYMUR QIZI",
+            "attendance": [
+              "+",
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 16,
+            "name": "ADAN NURİYEVA FUAD QIZI",
+            "attendance": [
+              "+",
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 17,
+            "name": "ZAMİQ NƏSİRLİ ZABİT OĞLU",
+            "attendance": [
+              "+",
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 18,
+            "name": "AYAN BAYRAMOVA ZƏFƏR QIZI",
+            "attendance": [
+              "+",
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 19,
+            "name": "FAZİL SÜLEYMANLI ƏLƏSGƏR OĞLU",
+            "attendance": [
+              "+",
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          }
+        ],
+        "totalHours": 54
+      },
+      {
+        "name": "Ədəbiyyat",
+        "dates": [
+          "15.09"
+        ],
+        "limit": 5,
+        "teacher": "A. Sevda",
+        "students": [
+          {
+            "id": 1,
+            "name": "NİSƏXANIM BAYRAMOVA NATİQ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 2,
+            "name": "MƏHƏMMƏD MƏHƏRRƏMOV ZAHİD OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 3,
+            "name": "AİSƏ HÜSEYNZADƏ ELDƏNİZ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 4,
+            "name": "ZEYNAB MƏMMƏDOVA RAHİM QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 5,
+            "name": "SƏBİNA HÜSEYNOVA XALIQ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 6,
+            "name": "RAZİYYƏ ƏLİYEVA SEYMUR OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 7,
+            "name": "TÖHFA BABAYEVA ELDƏNİZ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 8,
+            "name": "MİRSƏİD ASAYEV AMİD OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 9,
+            "name": "SABİR BAĞIRZADƏ QABİL OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 10,
+            "name": "AYSEL NOVRUZLU CAMİL QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 11,
+            "name": "FATİMƏ BABAZADƏ AMİN QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 12,
+            "name": "NİSA ƏLİZADƏ İBRAHİM QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 13,
+            "name": "AYNUR BABAYEVA İGİD QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 14,
+            "name": "GÜLMİRƏ ABDULLA NAMOĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 15,
+            "name": "İLAHƏ BAYRAMLI SEYMUR QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 16,
+            "name": "ADAN NURİYEVA FUAD QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 17,
+            "name": "ZAMİQ NƏSİRLİ ZABİT OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 18,
+            "name": "AYAN BAYRAMOVA ZƏFƏR QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 19,
+            "name": "FAZİL SÜLEYMANLI ƏLƏSGƏR OĞLU",
             "attendance": [
               "+"
             ],
             "excuseNote": "",
             "expulsionNote": ""
           }
-        ]
-      }
-    },
-    "eduType": "İlkin və Texniki Peşə",
-    "groupNum": "s",
-    "subjects": [
+        ],
+        "totalHours": 18
+      },
       {
-        "name": "s",
+        "name": "Xarici dil",
+        "dates": [
+          "15.09"
+        ],
+        "limit": 27,
+        "teacher": "Məryəm",
+        "students": [
+          {
+            "id": 1,
+            "name": "NİSƏXANIM BAYRAMOVA NATİQ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 2,
+            "name": "MƏHƏMMƏD MƏHƏRRƏMOV ZAHİD OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 3,
+            "name": "AİSƏ HÜSEYNZADƏ ELDƏNİZ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 4,
+            "name": "ZEYNAB MƏMMƏDOVA RAHİM QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 5,
+            "name": "SƏBİNA HÜSEYNOVA XALIQ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 6,
+            "name": "RAZİYYƏ ƏLİYEVA SEYMUR OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 7,
+            "name": "TÖHFA BABAYEVA ELDƏNİZ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 8,
+            "name": "MİRSƏİD ASAYEV AMİD OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 9,
+            "name": "SABİR BAĞIRZADƏ QABİL OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 10,
+            "name": "AYSEL NOVRUZLU CAMİL QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 11,
+            "name": "FATİMƏ BABAZADƏ AMİN QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 12,
+            "name": "NİSA ƏLİZADƏ İBRAHİM QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 13,
+            "name": "AYNUR BABAYEVA İGİD QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 14,
+            "name": "GÜLMİRƏ ABDULLA NAMOĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 15,
+            "name": "İLAHƏ BAYRAMLI SEYMUR QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 16,
+            "name": "ADAN NURİYEVA FUAD QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 17,
+            "name": "ZAMİQ NƏSİRLİ ZABİT OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 18,
+            "name": "AYAN BAYRAMOVA ZƏFƏR QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 19,
+            "name": "FAZİL SÜLEYMANLI ƏLƏSGƏR OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          }
+        ],
+        "totalHours": 108
+      },
+      {
+        "name": "Riyaziyyat",
         "dates": [
           "15.09"
         ],
         "limit": 18,
-        "teacher": "Müəllim",
+        "teacher": "Nərmin",
         "students": [
           {
             "id": 1,
-            "name": "S",
+            "name": "NİSƏXANIM BAYRAMOVA NATİQ QIZI",
+            "attendance": [
+              "+q"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 2,
+            "name": "MƏHƏMMƏD MƏHƏRRƏMOV ZAHİD OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 3,
+            "name": "AİSƏ HÜSEYNZADƏ ELDƏNİZ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 4,
+            "name": "ZEYNAB MƏMMƏDOVA RAHİM QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 5,
+            "name": "SƏBİNA HÜSEYNOVA XALIQ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 6,
+            "name": "RAZİYYƏ ƏLİYEVA SEYMUR OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 7,
+            "name": "TÖHFA BABAYEVA ELDƏNİZ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 8,
+            "name": "MİRSƏİD ASAYEV AMİD OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 9,
+            "name": "SABİR BAĞIRZADƏ QABİL OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 10,
+            "name": "AYSEL NOVRUZLU CAMİL QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 11,
+            "name": "FATİMƏ BABAZADƏ AMİN QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 12,
+            "name": "NİSA ƏLİZADƏ İBRAHİM QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 13,
+            "name": "AYNUR BABAYEVA İGİD QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 14,
+            "name": "GÜLMİRƏ ABDULLA NAMOĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 15,
+            "name": "İLAHƏ BAYRAMLI SEYMUR QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 16,
+            "name": "ADAN NURİYEVA FUAD QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 17,
+            "name": "ZAMİQ NƏSİRLİ ZABİT OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 18,
+            "name": "AYAN BAYRAMOVA ZƏFƏR QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 19,
+            "name": "FAZİL SÜLEYMANLI ƏLƏSGƏR OĞLU",
             "attendance": [
               "+"
             ],
@@ -91,8 +1705,2654 @@
           }
         ],
         "totalHours": 72
+      },
+      {
+        "name": "İnformatika",
+        "dates": [
+          "15.09"
+        ],
+        "limit": 14,
+        "teacher": "Məmməd",
+        "students": [
+          {
+            "id": 1,
+            "name": "NİSƏXANIM BAYRAMOVA NATİQ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 2,
+            "name": "MƏHƏMMƏD MƏHƏRRƏMOV ZAHİD OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 3,
+            "name": "AİSƏ HÜSEYNZADƏ ELDƏNİZ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 4,
+            "name": "ZEYNAB MƏMMƏDOVA RAHİM QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 5,
+            "name": "SƏBİNA HÜSEYNOVA XALIQ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 6,
+            "name": "RAZİYYƏ ƏLİYEVA SEYMUR OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 7,
+            "name": "TÖHFA BABAYEVA ELDƏNİZ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 8,
+            "name": "MİRSƏİD ASAYEV AMİD OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 9,
+            "name": "SABİR BAĞIRZADƏ QABİL OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 10,
+            "name": "AYSEL NOVRUZLU CAMİL QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 11,
+            "name": "FATİMƏ BABAZADƏ AMİN QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 12,
+            "name": "NİSA ƏLİZADƏ İBRAHİM QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 13,
+            "name": "AYNUR BABAYEVA İGİD QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 14,
+            "name": "GÜLMİRƏ ABDULLA NAMOĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 15,
+            "name": "İLAHƏ BAYRAMLI SEYMUR QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 16,
+            "name": "ADAN NURİYEVA FUAD QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 17,
+            "name": "ZAMİQ NƏSİRLİ ZABİT OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 18,
+            "name": "AYAN BAYRAMOVA ZƏFƏR QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 19,
+            "name": "FAZİL SÜLEYMANLI ƏLƏSGƏR OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          }
+        ],
+        "totalHours": 54
+      },
+      {
+        "name": "Azərbaycan tarixi",
+        "dates": [
+          "15.09"
+        ],
+        "limit": 9,
+        "teacher": "Ruqiyyə",
+        "students": [
+          {
+            "id": 1,
+            "name": "NİSƏXANIM BAYRAMOVA NATİQ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 2,
+            "name": "MƏHƏMMƏD MƏHƏRRƏMOV ZAHİD OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 3,
+            "name": "AİSƏ HÜSEYNZADƏ ELDƏNİZ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 4,
+            "name": "ZEYNAB MƏMMƏDOVA RAHİM QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 5,
+            "name": "SƏBİNA HÜSEYNOVA XALIQ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 6,
+            "name": "RAZİYYƏ ƏLİYEVA SEYMUR OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 7,
+            "name": "TÖHFA BABAYEVA ELDƏNİZ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 8,
+            "name": "MİRSƏİD ASAYEV AMİD OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 9,
+            "name": "SABİR BAĞIRZADƏ QABİL OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 10,
+            "name": "AYSEL NOVRUZLU CAMİL QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 11,
+            "name": "FATİMƏ BABAZADƏ AMİN QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 12,
+            "name": "NİSA ƏLİZADƏ İBRAHİM QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 13,
+            "name": "AYNUR BABAYEVA İGİD QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 14,
+            "name": "GÜLMİRƏ ABDULLA NAMOĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 15,
+            "name": "İLAHƏ BAYRAMLI SEYMUR QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 16,
+            "name": "ADAN NURİYEVA FUAD QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 17,
+            "name": "ZAMİQ NƏSİRLİ ZABİT OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 18,
+            "name": "AYAN BAYRAMOVA ZƏFƏR QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 19,
+            "name": "FAZİL SÜLEYMANLI ƏLƏSGƏR OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          }
+        ],
+        "totalHours": 36
+      },
+      {
+        "name": "Ümumi tarix",
+        "dates": [
+          "15.09"
+        ],
+        "limit": 5,
+        "teacher": "Ruqiyyə",
+        "students": [
+          {
+            "id": 1,
+            "name": "NİSƏXANIM BAYRAMOVA NATİQ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 2,
+            "name": "MƏHƏMMƏD MƏHƏRRƏMOV ZAHİD OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 3,
+            "name": "AİSƏ HÜSEYNZADƏ ELDƏNİZ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 4,
+            "name": "ZEYNAB MƏMMƏDOVA RAHİM QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 5,
+            "name": "SƏBİNA HÜSEYNOVA XALIQ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 6,
+            "name": "RAZİYYƏ ƏLİYEVA SEYMUR OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 7,
+            "name": "TÖHFA BABAYEVA ELDƏNİZ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 8,
+            "name": "MİRSƏİD ASAYEV AMİD OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 9,
+            "name": "SABİR BAĞIRZADƏ QABİL OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 10,
+            "name": "AYSEL NOVRUZLU CAMİL QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 11,
+            "name": "FATİMƏ BABAZADƏ AMİN QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 12,
+            "name": "NİSA ƏLİZADƏ İBRAHİM QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 13,
+            "name": "AYNUR BABAYEVA İGİD QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 14,
+            "name": "GÜLMİRƏ ABDULLA NAMOĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 15,
+            "name": "İLAHƏ BAYRAMLI SEYMUR QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 16,
+            "name": "ADAN NURİYEVA FUAD QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 17,
+            "name": "ZAMİQ NƏSİRLİ ZABİT OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 18,
+            "name": "AYAN BAYRAMOVA ZƏFƏR QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 19,
+            "name": "FAZİL SÜLEYMANLI ƏLƏSGƏR OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          }
+        ],
+        "totalHours": 18
+      },
+      {
+        "name": "Fizika",
+        "dates": [
+          "15.09"
+        ],
+        "limit": 5,
+        "teacher": "B.S.",
+        "students": [
+          {
+            "id": 1,
+            "name": "NİSƏXANIM BAYRAMOVA NATİQ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 2,
+            "name": "MƏHƏMMƏD MƏHƏRRƏMOV ZAHİD OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 3,
+            "name": "AİSƏ HÜSEYNZADƏ ELDƏNİZ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 4,
+            "name": "ZEYNAB MƏMMƏDOVA RAHİM QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 5,
+            "name": "SƏBİNA HÜSEYNOVA XALIQ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 6,
+            "name": "RAZİYYƏ ƏLİYEVA SEYMUR OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 7,
+            "name": "TÖHFA BABAYEVA ELDƏNİZ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 8,
+            "name": "MİRSƏİD ASAYEV AMİD OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 9,
+            "name": "SABİR BAĞIRZADƏ QABİL OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 10,
+            "name": "AYSEL NOVRUZLU CAMİL QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 11,
+            "name": "FATİMƏ BABAZADƏ AMİN QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 12,
+            "name": "NİSA ƏLİZADƏ İBRAHİM QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 13,
+            "name": "AYNUR BABAYEVA İGİD QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 14,
+            "name": "GÜLMİRƏ ABDULLA NAMOĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 15,
+            "name": "İLAHƏ BAYRAMLI SEYMUR QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 16,
+            "name": "ADAN NURİYEVA FUAD QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 17,
+            "name": "ZAMİQ NƏSİRLİ ZABİT OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 18,
+            "name": "AYAN BAYRAMOVA ZƏFƏR QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 19,
+            "name": "FAZİL SÜLEYMANLI ƏLƏSGƏR OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          }
+        ],
+        "totalHours": 18
+      },
+      {
+        "name": "Biologiya",
+        "dates": [
+          "15.09"
+        ],
+        "limit": 5,
+        "teacher": "Ə. Arzu",
+        "students": [
+          {
+            "id": 1,
+            "name": "NİSƏXANIM BAYRAMOVA NATİQ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 2,
+            "name": "MƏHƏMMƏD MƏHƏRRƏMOV ZAHİD OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 3,
+            "name": "AİSƏ HÜSEYNZADƏ ELDƏNİZ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 4,
+            "name": "ZEYNAB MƏMMƏDOVA RAHİM QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 5,
+            "name": "SƏBİNA HÜSEYNOVA XALIQ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 6,
+            "name": "RAZİYYƏ ƏLİYEVA SEYMUR OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 7,
+            "name": "TÖHFA BABAYEVA ELDƏNİZ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 8,
+            "name": "MİRSƏİD ASAYEV AMİD OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 9,
+            "name": "SABİR BAĞIRZADƏ QABİL OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 10,
+            "name": "AYSEL NOVRUZLU CAMİL QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 11,
+            "name": "FATİMƏ BABAZADƏ AMİN QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 12,
+            "name": "NİSA ƏLİZADƏ İBRAHİM QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 13,
+            "name": "AYNUR BABAYEVA İGİD QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 14,
+            "name": "GÜLMİRƏ ABDULLA NAMOĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 15,
+            "name": "İLAHƏ BAYRAMLI SEYMUR QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 16,
+            "name": "ADAN NURİYEVA FUAD QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 17,
+            "name": "ZAMİQ NƏSİRLİ ZABİT OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 18,
+            "name": "AYAN BAYRAMOVA ZƏFƏR QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 19,
+            "name": "FAZİL SÜLEYMANLI ƏLƏSGƏR OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          }
+        ],
+        "totalHours": 18
+      },
+      {
+        "name": "Coğrafiya",
+        "dates": [
+          "15.09"
+        ],
+        "limit": 5,
+        "teacher": "Firuzə",
+        "students": [
+          {
+            "id": 1,
+            "name": "NİSƏXANIM BAYRAMOVA NATİQ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 2,
+            "name": "MƏHƏMMƏD MƏHƏRRƏMOV ZAHİD OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 3,
+            "name": "AİSƏ HÜSEYNZADƏ ELDƏNİZ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 4,
+            "name": "ZEYNAB MƏMMƏDOVA RAHİM QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 5,
+            "name": "SƏBİNA HÜSEYNOVA XALIQ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 6,
+            "name": "RAZİYYƏ ƏLİYEVA SEYMUR OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 7,
+            "name": "TÖHFA BABAYEVA ELDƏNİZ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 8,
+            "name": "MİRSƏİD ASAYEV AMİD OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 9,
+            "name": "SABİR BAĞIRZADƏ QABİL OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 10,
+            "name": "AYSEL NOVRUZLU CAMİL QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 11,
+            "name": "FATİMƏ BABAZADƏ AMİN QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 12,
+            "name": "NİSA ƏLİZADƏ İBRAHİM QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 13,
+            "name": "AYNUR BABAYEVA İGİD QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 14,
+            "name": "GÜLMİRƏ ABDULLA NAMOĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 15,
+            "name": "İLAHƏ BAYRAMLI SEYMUR QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 16,
+            "name": "ADAN NURİYEVA FUAD QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 17,
+            "name": "ZAMİQ NƏSİRLİ ZABİT OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 18,
+            "name": "AYAN BAYRAMOVA ZƏFƏR QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 19,
+            "name": "FAZİL SÜLEYMANLI ƏLƏSGƏR OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          }
+        ],
+        "totalHours": 18
+      },
+      {
+        "name": "Kimya",
+        "dates": [
+          "15.09"
+        ],
+        "limit": 5,
+        "teacher": "Şəbnəm",
+        "students": [
+          {
+            "id": 1,
+            "name": "NİSƏXANIM BAYRAMOVA NATİQ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 2,
+            "name": "MƏHƏMMƏD MƏHƏRRƏMOV ZAHİD OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 3,
+            "name": "AİSƏ HÜSEYNZADƏ ELDƏNİZ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 4,
+            "name": "ZEYNAB MƏMMƏDOVA RAHİM QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 5,
+            "name": "SƏBİNA HÜSEYNOVA XALIQ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 6,
+            "name": "RAZİYYƏ ƏLİYEVA SEYMUR OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 7,
+            "name": "TÖHFA BABAYEVA ELDƏNİZ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 8,
+            "name": "MİRSƏİD ASAYEV AMİD OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 9,
+            "name": "SABİR BAĞIRZADƏ QABİL OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 10,
+            "name": "AYSEL NOVRUZLU CAMİL QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 11,
+            "name": "FATİMƏ BABAZADƏ AMİN QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 12,
+            "name": "NİSA ƏLİZADƏ İBRAHİM QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 13,
+            "name": "AYNUR BABAYEVA İGİD QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 14,
+            "name": "GÜLMİRƏ ABDULLA NAMOĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 15,
+            "name": "İLAHƏ BAYRAMLI SEYMUR QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 16,
+            "name": "ADAN NURİYEVA FUAD QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 17,
+            "name": "ZAMİQ NƏSİRLİ ZABİT OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 18,
+            "name": "AYAN BAYRAMOVA ZƏFƏR QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 19,
+            "name": "FAZİL SÜLEYMANLI ƏLƏSGƏR OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          }
+        ],
+        "totalHours": 18
+      },
+      {
+        "name": "Fiziki tərbiyə",
+        "dates": [
+          "15.09"
+        ],
+        "limit": 9,
+        "teacher": "Əjdər",
+        "students": [
+          {
+            "id": 1,
+            "name": "NİSƏXANIM BAYRAMOVA NATİQ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 2,
+            "name": "MƏHƏMMƏD MƏHƏRRƏMOV ZAHİD OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 3,
+            "name": "AİSƏ HÜSEYNZADƏ ELDƏNİZ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 4,
+            "name": "ZEYNAB MƏMMƏDOVA RAHİM QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 5,
+            "name": "SƏBİNA HÜSEYNOVA XALIQ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 6,
+            "name": "RAZİYYƏ ƏLİYEVA SEYMUR OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 7,
+            "name": "TÖHFA BABAYEVA ELDƏNİZ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 8,
+            "name": "MİRSƏİD ASAYEV AMİD OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 9,
+            "name": "SABİR BAĞIRZADƏ QABİL OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 10,
+            "name": "AYSEL NOVRUZLU CAMİL QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 11,
+            "name": "FATİMƏ BABAZADƏ AMİN QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 12,
+            "name": "NİSA ƏLİZADƏ İBRAHİM QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 13,
+            "name": "AYNUR BABAYEVA İGİD QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 14,
+            "name": "GÜLMİRƏ ABDULLA NAMOĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 15,
+            "name": "İLAHƏ BAYRAMLI SEYMUR QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 16,
+            "name": "ADAN NURİYEVA FUAD QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 17,
+            "name": "ZAMİQ NƏSİRLİ ZABİT OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 18,
+            "name": "AYAN BAYRAMOVA ZƏFƏR QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 19,
+            "name": "FAZİL SÜLEYMANLI ƏLƏSGƏR OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          }
+        ],
+        "totalHours": 36
+      },
+      {
+        "name": "Çağırışaqədərki hazırlıq",
+        "dates": [
+          "15.09"
+        ],
+        "limit": 9,
+        "teacher": "Elvar",
+        "students": [
+          {
+            "id": 1,
+            "name": "NİSƏXANIM BAYRAMOVA NATİQ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 2,
+            "name": "MƏHƏMMƏD MƏHƏRRƏMOV ZAHİD OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 3,
+            "name": "AİSƏ HÜSEYNZADƏ ELDƏNİZ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 4,
+            "name": "ZEYNAB MƏMMƏDOVA RAHİM QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 5,
+            "name": "SƏBİNA HÜSEYNOVA XALIQ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 6,
+            "name": "RAZİYYƏ ƏLİYEVA SEYMUR OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 7,
+            "name": "TÖHFA BABAYEVA ELDƏNİZ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 8,
+            "name": "MİRSƏİD ASAYEV AMİD OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 9,
+            "name": "SABİR BAĞIRZADƏ QABİL OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 10,
+            "name": "AYSEL NOVRUZLU CAMİL QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 11,
+            "name": "FATİMƏ BABAZADƏ AMİN QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 12,
+            "name": "NİSA ƏLİZADƏ İBRAHİM QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 13,
+            "name": "AYNUR BABAYEVA İGİD QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 14,
+            "name": "GÜLMİRƏ ABDULLA NAMOĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 15,
+            "name": "İLAHƏ BAYRAMLI SEYMUR QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 16,
+            "name": "ADAN NURİYEVA FUAD QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 17,
+            "name": "ZAMİQ NƏSİRLİ ZABİT OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 18,
+            "name": "AYAN BAYRAMOVA ZƏFƏR QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 19,
+            "name": "FAZİL SÜLEYMANLI ƏLƏSGƏR OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          }
+        ],
+        "totalHours": 36
+      },
+      {
+        "name": "Praktiki laboratoriya / İstehsalat təlimi",
+        "dates": [
+          "15.09"
+        ],
+        "limit": 32,
+        "teacher": "Rüfət",
+        "students": [
+          {
+            "id": 1,
+            "name": "NİSƏXANIM BAYRAMOVA NATİQ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 2,
+            "name": "MƏHƏMMƏD MƏHƏRRƏMOV ZAHİD OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 3,
+            "name": "AİSƏ HÜSEYNZADƏ ELDƏNİZ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 4,
+            "name": "ZEYNAB MƏMMƏDOVA RAHİM QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 5,
+            "name": "SƏBİNA HÜSEYNOVA XALIQ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 6,
+            "name": "RAZİYYƏ ƏLİYEVA SEYMUR OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 7,
+            "name": "TÖHFA BABAYEVA ELDƏNİZ QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 8,
+            "name": "MİRSƏİD ASAYEV AMİD OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 9,
+            "name": "SABİR BAĞIRZADƏ QABİL OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 10,
+            "name": "AYSEL NOVRUZLU CAMİL QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 11,
+            "name": "FATİMƏ BABAZADƏ AMİN QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 12,
+            "name": "NİSA ƏLİZADƏ İBRAHİM QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 13,
+            "name": "AYNUR BABAYEVA İGİD QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 14,
+            "name": "GÜLMİRƏ ABDULLA NAMOĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 15,
+            "name": "İLAHƏ BAYRAMLI SEYMUR QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 16,
+            "name": "ADAN NURİYEVA FUAD QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 17,
+            "name": "ZAMİQ NƏSİRLİ ZABİT OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 18,
+            "name": "AYAN BAYRAMOVA ZƏFƏR QIZI",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          },
+          {
+            "id": 19,
+            "name": "FAZİL SÜLEYMANLI ƏLƏSGƏR OĞLU",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          }
+        ],
+        "totalHours": 126
       }
     ],
     "sinifRehberi": ""
+  },
+  {
+    "id": 2,
+    "pin": "2026",
+    "name": "Proqramlaşdırma 4 illik - 1-ci kurs",
+    "groupNum": "Qrup № 040205",
+    "course": "1-ci kurs",
+    "eduType": "YTP",
+    "sinifRehberi": "",
+    "usta": "",
+    "subjects": [
+      {
+        "name": "Alqoritmlər və verilənlər strukturu",
+        "totalHours": 120,
+        "limit": 30,
+        "teacher": "Rəşad müəllim",
+        "dates": [
+          "15.09"
+        ],
+        "students": [
+          {
+            "id": 1,
+            "name": "HƏSƏNOV MURAD RƏŞAD OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 2,
+            "name": "QULIYEVA GÜNEL ELŞƏN QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 3,
+            "name": "MƏMMƏDOV TURAL NAMIQ OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 4,
+            "name": "ƏLIYEVA NIGAR VÜQAR QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 5,
+            "name": "İBRAHIMOV KAMRAN SAMIR OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 6,
+            "name": "CƏFƏROVA LEYLA ZAUR QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 7,
+            "name": "RÜSTƏMOV ELVIN ARZU OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 8,
+            "name": "HÜSEYNOVA AYSEL İLQAR QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Veb proqramlaşdırma",
+        "totalHours": 90,
+        "limit": 23,
+        "teacher": "Leyla müəllimə",
+        "dates": [
+          "15.09"
+        ],
+        "students": [
+          {
+            "id": 1,
+            "name": "HƏSƏNOV MURAD RƏŞAD OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 2,
+            "name": "QULIYEVA GÜNEL ELŞƏN QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 3,
+            "name": "MƏMMƏDOV TURAL NAMIQ OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 4,
+            "name": "ƏLIYEVA NIGAR VÜQAR QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 5,
+            "name": "İBRAHIMOV KAMRAN SAMIR OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 6,
+            "name": "CƏFƏROVA LEYLA ZAUR QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 7,
+            "name": "RÜSTƏMOV ELVIN ARZU OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 8,
+            "name": "HÜSEYNOVA AYSEL İLQAR QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Verilənlər bazası",
+        "totalHours": 75,
+        "limit": 19,
+        "teacher": "Samir müəllim",
+        "dates": [
+          "15.09"
+        ],
+        "students": [
+          {
+            "id": 1,
+            "name": "HƏSƏNOV MURAD RƏŞAD OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 2,
+            "name": "QULIYEVA GÜNEL ELŞƏN QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 3,
+            "name": "MƏMMƏDOV TURAL NAMIQ OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 4,
+            "name": "ƏLIYEVA NIGAR VÜQAR QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 5,
+            "name": "İBRAHIMOV KAMRAN SAMIR OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 6,
+            "name": "CƏFƏROVA LEYLA ZAUR QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 7,
+            "name": "RÜSTƏMOV ELVIN ARZU OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 8,
+            "name": "HÜSEYNOVA AYSEL İLQAR QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Xarici dil",
+        "totalHours": 60,
+        "limit": 15,
+        "teacher": "Nərmin müəllimə",
+        "dates": [
+          "15.09"
+        ],
+        "students": [
+          {
+            "id": 1,
+            "name": "HƏSƏNOV MURAD RƏŞAD OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 2,
+            "name": "QULIYEVA GÜNEL ELŞƏN QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 3,
+            "name": "MƏMMƏDOV TURAL NAMIQ OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 4,
+            "name": "ƏLIYEVA NIGAR VÜQAR QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 5,
+            "name": "İBRAHIMOV KAMRAN SAMIR OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 6,
+            "name": "CƏFƏROVA LEYLA ZAUR QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 7,
+            "name": "RÜSTƏMOV ELVIN ARZU OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 8,
+            "name": "HÜSEYNOVA AYSEL İLQAR QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          }
+        ]
+      }
+    ],
+    "months": {
+      "Sentyabr": {
+        "dates": [
+          "15.09"
+        ],
+        "students": [
+          {
+            "id": 1,
+            "name": "HƏSƏNOV MURAD RƏŞAD OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 2,
+            "name": "QULIYEVA GÜNEL ELŞƏN QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 3,
+            "name": "MƏMMƏDOV TURAL NAMIQ OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 4,
+            "name": "ƏLIYEVA NIGAR VÜQAR QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 5,
+            "name": "İBRAHIMOV KAMRAN SAMIR OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 6,
+            "name": "CƏFƏROVA LEYLA ZAUR QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 7,
+            "name": "RÜSTƏMOV ELVIN ARZU OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 8,
+            "name": "HÜSEYNOVA AYSEL İLQAR QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          }
+        ]
+      },
+      "Oktyabr": {
+        "dates": [
+          "01.10"
+        ],
+        "students": [
+          {
+            "id": 1,
+            "name": "HƏSƏNOV MURAD RƏŞAD OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 2,
+            "name": "QULIYEVA GÜNEL ELŞƏN QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 3,
+            "name": "MƏMMƏDOV TURAL NAMIQ OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 4,
+            "name": "ƏLIYEVA NIGAR VÜQAR QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 5,
+            "name": "İBRAHIMOV KAMRAN SAMIR OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 6,
+            "name": "CƏFƏROVA LEYLA ZAUR QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 7,
+            "name": "RÜSTƏMOV ELVIN ARZU OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 8,
+            "name": "HÜSEYNOVA AYSEL İLQAR QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          }
+        ]
+      },
+      "Noyabr": {
+        "dates": [
+          "01.11"
+        ],
+        "students": [
+          {
+            "id": 1,
+            "name": "HƏSƏNOV MURAD RƏŞAD OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 2,
+            "name": "QULIYEVA GÜNEL ELŞƏN QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 3,
+            "name": "MƏMMƏDOV TURAL NAMIQ OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 4,
+            "name": "ƏLIYEVA NIGAR VÜQAR QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 5,
+            "name": "İBRAHIMOV KAMRAN SAMIR OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 6,
+            "name": "CƏFƏROVA LEYLA ZAUR QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 7,
+            "name": "RÜSTƏMOV ELVIN ARZU OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 8,
+            "name": "HÜSEYNOVA AYSEL İLQAR QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          }
+        ]
+      },
+      "Dekabr": {
+        "dates": [],
+        "students": [
+          {
+            "id": 1,
+            "name": "HƏSƏNOV MURAD RƏŞAD OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 2,
+            "name": "QULIYEVA GÜNEL ELŞƏN QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 3,
+            "name": "MƏMMƏDOV TURAL NAMIQ OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 4,
+            "name": "ƏLIYEVA NIGAR VÜQAR QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 5,
+            "name": "İBRAHIMOV KAMRAN SAMIR OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 6,
+            "name": "CƏFƏROVA LEYLA ZAUR QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 7,
+            "name": "RÜSTƏMOV ELVIN ARZU OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 8,
+            "name": "HÜSEYNOVA AYSEL İLQAR QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          }
+        ]
+      },
+      "May": {
+        "dates": [
+          "05.05"
+        ],
+        "students": [
+          {
+            "id": 1,
+            "name": "HƏSƏNOV MURAD RƏŞAD OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 2,
+            "name": "QULIYEVA GÜNEL ELŞƏN QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 3,
+            "name": "MƏMMƏDOV TURAL NAMIQ OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 4,
+            "name": "ƏLIYEVA NIGAR VÜQAR QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 5,
+            "name": "İBRAHIMOV KAMRAN SAMIR OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 6,
+            "name": "CƏFƏROVA LEYLA ZAUR QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 7,
+            "name": "RÜSTƏMOV ELVIN ARZU OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          },
+          {
+            "id": 8,
+            "name": "HÜSEYNOVA AYSEL İLQAR QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+"
+            ]
+          }
+        ]
+      },
+      "Yanvar": {
+        "dates": [
+          "05.01"
+        ],
+        "students": [
+          {
+            "id": 1,
+            "name": "HƏSƏNOV MURAD RƏŞAD OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+",
+              "+"
+            ]
+          },
+          {
+            "id": 2,
+            "name": "QULIYEVA GÜNEL ELŞƏN QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+",
+              "+"
+            ]
+          },
+          {
+            "id": 3,
+            "name": "MƏMMƏDOV TURAL NAMIQ OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+",
+              "+"
+            ]
+          },
+          {
+            "id": 4,
+            "name": "ƏLIYEVA NIGAR VÜQAR QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+",
+              "+"
+            ]
+          },
+          {
+            "id": 5,
+            "name": "İBRAHIMOV KAMRAN SAMIR OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+",
+              "+"
+            ]
+          },
+          {
+            "id": 6,
+            "name": "CƏFƏROVA LEYLA ZAUR QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+",
+              "+"
+            ]
+          },
+          {
+            "id": 7,
+            "name": "RÜSTƏMOV ELVIN ARZU OĞLU",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+",
+              "+"
+            ]
+          },
+          {
+            "id": 8,
+            "name": "HÜSEYNOVA AYSEL İLQAR QIZI",
+            "excuseNote": "",
+            "expulsionNote": "",
+            "attendance": [
+              "+",
+              "+"
+            ]
+          }
+        ]
+      }
+    }
   }
 ]
