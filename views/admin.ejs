@@ -1,0 +1,73 @@
+<%- include("partials/header", { title }) %>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .purple-header {
+            background: linear-gradient(90deg, #5b1b9a 0%, #6d28d9 100%);
+        }
+        .excel-red-alert {
+            background-color: #fee2e2;
+        }
+    </style>
+</head>
+
+
+    <main class="max-w-5xl mx-auto p-6 space-y-5">
+        <div class="flex flex-wrap justify-between items-center gap-3">
+            <div>
+                <h1 class="text-2xl font-black text-purple-950">İnzibati heyətin girişi</h1>
+                <p class="text-xs text-slate-500 mt-1">Qruplar, fənn jurnalları, üzrlü qeydlər və xaric olunma qeydləri</p>
+            </div>
+
+        </div>
+
+        <!-- PIN Giriş Bloku -->
+        <div id="adminLoginBox" class="bg-white p-6 rounded-2xl border border-purple-200 max-w-md shadow-sm">
+            <label for="adminPinInput" class="block text-xs font-bold text-slate-700 mb-2">İnzibati PIN Şifrəsi</label>
+            <div class="flex gap-2">
+                <input id="adminPinInput" type="password" placeholder="PIN daxil edin (məs: 1234)" class="flex-1 p-2.5 border-2 border-purple-200 rounded-xl text-sm focus:outline-none focus:border-purple-500">
+                <button type="button" onclick="loginAdmin()" class="bg-purple-700 hover:bg-purple-800 text-white font-bold px-5 py-2.5 rounded-xl text-sm cursor-pointer">Daxil ol</button>
+            </div>
+            <p id="adminAuthMsg" class="text-xs text-red-600 font-bold mt-2 hidden"></p>
+        </div>
+
+        <!-- İdarəetmə Paneli (PIN təsdiqlənəndən sonra açılır) -->
+        <div id="adminDashboard" class="hidden space-y-4">
+            <!-- Qruplar Siyahısı Görünüşü -->
+            <div id="adminGroupsView" class="space-y-4">
+                <div id="adminOver20Banner" class="p-4 rounded-2xl border-2 border-emerald-300 bg-emerald-50 text-emerald-900 text-xs sm:text-sm font-bold">
+                    Hazırda heç bir ixtisas və fənn üzrə 20% qayib həddini keçən tələbə yoxdur.
+                </div>
+
+                <div id="adminGroupsList" class="space-y-4"></div>
+            </div>
+
+            <!-- Jurnal Baxış Görünüşü -->
+            <div id="adminJournalView" class="hidden bg-white p-5 sm:p-6 rounded-2xl border border-purple-200 shadow-sm space-y-4">
+                <div class="flex flex-wrap justify-between items-center gap-3">
+                    <h2 id="adminJournalTitle" class="text-lg sm:text-xl font-black text-purple-900"></h2>
+                    <button type="button" onclick="closeAdminJournalView()" class="bg-purple-50 hover:bg-purple-100 text-purple-800 text-xs font-bold px-4 py-2 rounded-xl cursor-pointer">&larr; Qruplara qayıt</button>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-2">
+                    <button id="adminModeGundelikBtn" type="button" onclick="switchAdminJournalMode('gundelik')" class="px-4 py-2 rounded-xl text-xs font-bold bg-purple-700 text-white cursor-pointer">Gündəlik Davamiyyət</button>
+                    <button id="adminModeFenlerBtn" type="button" onclick="switchAdminJournalMode('fenler')" class="px-4 py-2 rounded-xl text-xs font-bold bg-purple-50 text-purple-800 hover:bg-purple-100 cursor-pointer">Fənlər Jurnalı</button>
+                </div>
+
+                <div id="adminArchiveBar" class="flex flex-wrap items-center gap-2">
+                    <span class="text-xs font-bold text-slate-700 mr-1">Arxiv:</span>
+                    <div id="adminMonthButtons" class="flex flex-wrap items-center gap-2"></div>
+                </div>
+
+                <div id="adminSubjectSelectorWrap" class="hidden"></div>
+
+                <div class="overflow-x-auto rounded-xl border border-slate-200">
+                    <table id="adminJournalTable" class="w-full border-collapse text-xs sm:text-sm"></table>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="/js/attendance.js"></script>
+    <script src="/js/admin.js"></script>
+</body>
+</html>

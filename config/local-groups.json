@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "pin": "s",
+    "name": "1",
+    "usta": "",
+    "course": "1-ci kurs",
+    "months": {
+      "Dekabr": {
+        "dates": [],
+        "students": [
+          {
+            "id": 1,
+            "name": "S",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          }
+        ]
+      },
+      "Noyabr": {
+        "dates": [
+          "01.11"
+        ],
+        "students": [
+          {
+            "id": 1,
+            "name": "S",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          }
+        ]
+      },
+      "Oktyabr": {
+        "dates": [
+          "01.10"
+        ],
+        "students": [
+          {
+            "id": 1,
+            "name": "S",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          }
+        ]
+      },
+      "Sentyabr": {
+        "dates": [
+          "15.09"
+        ],
+        "students": [
+          {
+            "id": 1,
+            "name": "S",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          }
+        ]
+      }
+    },
+    "eduType": "İlkin və Texniki Peşə",
+    "groupNum": "s",
+    "subjects": [
+      {
+        "name": "s",
+        "dates": [
+          "15.09"
+        ],
+        "limit": 18,
+        "teacher": "Müəllim",
+        "students": [
+          {
+            "id": 1,
+            "name": "S",
+            "attendance": [
+              "+"
+            ],
+            "excuseNote": "",
+            "expulsionNote": ""
+          }
+        ],
+        "totalHours": 72
+      }
+    ],
+    "sinifRehberi": ""
+  }
+]
