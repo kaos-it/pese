@@ -1,6 +1,6 @@
 /* =========================================================
    ADMIN JOURNAL - TEACHER JOURNAL İLƏ TAM EYNİLƏŞDİRİLMİŞ
-   QAYIB GÖRÜNÜŞÜ + ÜMUMİ QAYIB HESABLAMASI
+   QAYIB GÖRÜNÜŞÜ + ÜMUMİ QAYIB HESABLAMASI (ŞİFRƏSİZ GİRİŞ)
    ========================================================= */
 
 let adminGroupsData = [];
@@ -17,13 +17,14 @@ document.addEventListener("DOMContentLoaded", async () => {
     const pinInput = document.getElementById("adminPinInput");
     if (pinInput) {
         pinInput.addEventListener("keydown", (e) => {
-            if (e.key === "Enter") loginAdmin();
+            if (e.key === "Enter") {
+                e.preventDefault();
+                showAdminDashboard();
+            }
         });
     }
 
-    if (sessionStorage.getItem("ldptm_admin_authed") === "true") {
-        await showAdminDashboard();
-    }
+    await showAdminDashboard();
 });
 
 function escHtml(str) {
@@ -204,56 +205,24 @@ async function saveGroupsToApiAndCache(groups) {
 
 
 /* =========================================================
-   4. ADMIN GİRİŞ / ÇIXIŞ VƏ DASHBOARD
+   4. ŞİFRƏSİZ GİRİŞ VƏ DASHBOARD
    ========================================================= */
 
 async function loginAdmin() {
-    const input = document.getElementById("adminPinInput");
-    const msg = document.getElementById("adminAuthMsg");
-    const pin = (input?.value || "").trim();
-
-    if (!pin) {
-        if (msg) {
-            msg.innerText = "Zəhmət olmasa PIN daxil edin.";
-            msg.classList.remove("hidden");
-        }
-        return;
-    }
-
-    try {
-        const res = await fetch("/api/auth/admin", {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ pin })
-        });
-        const data = await res.json();
-
-        if (res.ok && data && data.ok) {
-            sessionStorage.setItem("ldptm_admin_authed", "true");
-            if (msg) msg.classList.add("hidden");
-            await showAdminDashboard();
-        } else if (msg) {
-            msg.innerText = (data && data.message) || "Yanlış şifrə!";
-            msg.classList.remove("hidden");
-        }
-    } catch (err) {
-        if (msg) {
-            msg.innerText = "Serverlə əlaqə xətası baş verdi.";
-            msg.classList.remove("hidden");
-        }
-    }
+    await showAdminDashboard();
 }
 
 function logoutAdmin() {
-    sessionStorage.removeItem("ldptm_admin_authed");
     activeAdminGroupId = null;
     document.getElementById("adminJournalView")?.classList.add("hidden");
     document.getElementById("adminGroupsView")?.classList.remove("hidden");
-    document.getElementById("adminDashboard")?.classList.add("hidden");
-    document.getElementById("adminLoginBox")?.classList.remove("hidden");
+    showAdminDashboard();
 }
 
 async function showAdminDashboard() {
+    const msg = document.getElementById("adminAuthMsg");
+    if (msg) msg.classList.add("hidden");
+
     document.getElementById("adminLoginBox")?.classList.add("hidden");
     document.getElementById("adminDashboard")?.classList.remove("hidden");
 
